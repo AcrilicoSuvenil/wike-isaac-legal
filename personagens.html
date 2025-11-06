@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>persdonagens</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <header>
+        <img src="imagens/Binding_of_isaac_logo.png" alt="logo isaac">
+    <nav>
+      <a href="inimigos.html">INIMIGOS</a>
+      <a href="Index.html">INICIO</a>
+      <a href="items.html">ITEMS</a>
+      <a href="personagens.html">PERSONAGENS</a>
+      <a href="salas.html">SALAS</a>
+      <a href="formulario.html">CONTATE-ME</a>
+    </nav>
+  </header>
+  <div class="titulo-item">
+  <h1>personagens</h1>
+  <img src="imagens/azazel-removebg-preview.png" alt="item cogu" class="item-img">
+</div>
+  <p>Em The Binding of Isaac, os personagens jogáveis são parte essencial da experiência. Cada um possui atributos únicos (como quantidade de corações, dano, velocidade e lágrimas), além de itens iniciais exclusivos que mudam bastante a jogabilidade.
+
+O primeiro personagem é Isaac, mas ao longo do jogo é possível desbloquear muitos outros, como Magdalene, Cain, Judas, Eve, Samson, Azazel, Lazarus, Eden, The Lost, Lilith, Keeper, Apollyon, Bethany e Jacob & Esau, entre outros adicionados nas expansões.
+
+Esses personagens trazem diferentes estilos de jogo e desafios, forçando o jogador a se adaptar a cada partida. Alguns são voltados para resistência, outros para alto dano, enquanto certos personagens têm mecânicas totalmente diferentes (como The Lost, que não tem vida, ou Lilith, que luta usando um familiar).
+
+No total, considerando todas as expansões, existem mais de 15 personagens jogáveis, cada um com sua própria identidade, forma de desbloqueio e finais exclusivos, o que aumenta muito a rejogabilidade</p>
+<div class="carrossel">
+  <button class="seta esquerda" onclick="trocar(-1)">&#8592;</button>
+  <img id="imagem-carrossel" src="imagens/rebirth.jpg" alt="jogo isaac">
+  
+  <div class="info">
+    <h2 id="titulo-carrossel">The Binding of Isaac: Rebirth</h2>
+    <p id="descricao-carrossel">
+      Lançado em 2014, trouxe gráficos em pixel art, melhor desempenho e muito mais conteúdo que a versão original.
+    </p>
+  </div>
+
+  <button class="seta direita" onclick="trocar(1)">&#8594;</button>
+</div>
+
+
+<script>
+  const jogosIsaac = [
+    {
+      titulo: "Isaac",
+      descricao: "❤️ 3 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 1.0 | 🍀 Sorte: 0 | Itens: Nenhum → desbloqueia The D6 após derrotar ???",
+      img: "imagens/isaaac-removebg-preview.png"
+    },
+    {
+      titulo: "Magdalene",
+      descricao: "❤️ 4 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 0.85 | 🍀 Sorte: 0 | Item: Yum Heart",
+      img: "imagens/magdalene-removebg-preview.png"
+    },
+    {
+      titulo: "Cain",
+      descricao: "❤️ 2 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 1.3 | 🍀 Sorte: +1 | Item: Lucky Foot",
+      img: "imagens/cain-removebg-preview.png"
+    },
+    {
+      titulo: "Judas",
+      descricao: "❤️ 1 Coração Vermelho | 🔪 Dano: 4.0 | 👟 Vel: 1.1 | 🍀 Sorte: 0 | Item: Book of Belial",
+      img: "imagens/judas-removebg-preview.png"
+    },
+    {
+      titulo: "Blue Baby (???)",
+      descricao: "💙 3 Corações de Alma | 🔪 Dano: 3.5 | 👟 Vel: 1.1 | 🍀 Sorte: 0 | Item: The Poop",
+      img: "imagens/blue_baby-removebg-preview.png"
+    },
+    {
+      titulo: "Eve",
+      descricao: "❤️ 2 Corações Vermelhos | 🔪 Dano: 2.6 | 👟 Vel: 1.0 | 🍀 Sorte: 0 | Itens: Dead Bird, Whore of Babylon",
+      img: "imagens/eve-removebg-preview.png"
+    },
+    {
+      titulo: "Samson",
+      descricao: "❤️ 1 Vermelho + 1 Negro | 🔪 Dano: 3.5 | 👟 Vel: 1.1 | 🍀 Sorte: 0 | Item: Bloody Lust",
+      img: "imagens/sansão_isaac-removebg-preview.png"
+    },
+    {
+      titulo: "Azazel",
+      descricao: "🖤 3 Corações Negros | Brimstone curto | 👟 Vel: 1.25 | 🍀 Sorte: 0 | Itens: Mini Brimstone, Voo",
+      img: "imagens/azazel-removebg-preview.png"
+    },
+    {
+      titulo: "Lazarus",
+      descricao: "❤️ 3 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 1.0 | 🍀 Sorte: -1 | Item: Anemic (após desbloqueio)",
+      img: "imagens/lazarus-removebg-preview.png"
+    },
+    {
+      titulo: "Eden",
+      descricao: "Status e itens totalmente aleatórios em cada run. Sempre começa com 2 itens aleatórios.",
+      img: "imagens/eden-removebg-preview.png"
+    },
+    {
+      titulo: "The Lost",
+      descricao: "❤️ Nenhum | 🔪 Dano: 3.5 | 👟 Vel: 1.0 | 🍀 Sorte: 0 | Item: Holy Mantle (após desbloqueio em Afterbirth)",
+      img: "imagens/the_lost-removebg-preview.png"
+    },
+    {
+      titulo: "Lilith",
+      descricao: "❤️ 2 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 1.1 | 🍀 Sorte: 0 | Itens: Incubus, Cambion Conception, Box of Friends",
+      img: "imagens/lilith-removebg-preview.png"
+    },
+    {
+      titulo: "Keeper",
+      descricao: "💰 2 Corações de Moeda | 🔪 Dano: 3.5 | 👟 Vel: 0.9 | 🍀 Sorte: 0 | Itens: Wooden Nickel, Store Key (desbloqueio), Keeper’s Sack (Repentance)",
+      img: "imagens/keeper-removebg-preview.png"
+    },
+    {
+      titulo: "Apollyon",
+      descricao: "❤️ 3 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 1.0 | 🍀 Sorte: 0 | Item: Void",
+      img: "imagens/apolyon-removebg-preview.png"
+    },
+    {
+      titulo: "Bethany",
+      descricao: "❤️ 4 Corações Vermelhos | 🔪 Dano: 3.5 | 👟 Vel: 1.0 | 🍀 Sorte: 0 | Item: Book of Virtues",
+      img: "imagens/Captura_de_tela_2025-09-04_075516-removebg-preview.png"
+    },
+    {
+      titulo: "Jacob & Esau",
+      descricao: "❤️ 3 Corações Vermelhos compartilhados | Cada um tem status próprios | Itens: Nenhum",
+      img: "imagens/jacob_and_esau-removebg-preview.png"
+    }
+  ];
+
+  let indice = 0;
+
+  function trocar(direcao) {
+    indice += direcao;
+    if (indice < 0) indice = jogosIsaac.length - 1;
+    if (indice >= jogosIsaac.length) indice = 0;
+
+    document.getElementById("imagem-carrossel").src = jogosIsaac[indice].img;
+    document.getElementById("titulo-carrossel").innerText = jogosIsaac[indice].titulo;
+    document.getElementById("descricao-carrossel").innerText = jogosIsaac[indice].descricao;
+  }
+</script>
+
+<div class="titulo-items">
+  <h1>personagens tainted</h1>
+  <img src="imagens/tainted-removebg-preview.png" alt="tainted" class="item-img">
+</div>
+<p>Os Tainted são versões alternativas e corrompidas dos personagens principais, adicionadas em Repentance (2021). Cada um deles muda drasticamente a jogabilidade, oferecendo mecânicas únicas, restrições diferentes e estilos de jogo extremos.
+
+  Eles são desbloqueados ao usar a Red Key (ou Cracked Key) dentro do "Home", abrindo a porta especial no quarto do personagem.</p>
+
+  <div class="links-relacionados">
+<a href="https://bindingofisaacrebirth.fandom.com/wiki/Characters?dlcfilter=3" target="_blank">veja os personagens tainted</a>
+  </div>
+
+
+
+  <footer>
+    <div class="links-relacionados">
+      <h3>Links relacionados</h3>
+      <ul>
+        <li><a href="Index.html" target="_blank">volte ao inicio</a></li>
+        <li><a href="https://bindingofisaacrebirth.fandom.com/wiki/Binding_of_Isaac:_Rebirth_Wiki?dlcfilter=3" target="_blank">Wiki oficial de the binding of isaac</a></li>
+      </ul>
+    </div>
+  
+    <div class="creditos">
+      <p>Trabalho feito por Eduardo Gabriel Romero - Primeiro ano de Informática</p>
+    </div>
+  </footer>
+
+</body> 
+</html>

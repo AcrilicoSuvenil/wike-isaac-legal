@@ -1,0 +1,243 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:black;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    text-decoration-color: white;
+    text-align: center;
+  }
+  
+  header {
+    background-color:black;
+    padding: 20px;
+    text-align: center;
+     width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 6px;
+  }
+  
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  nav a {
+    color: goldenrod;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+  }
+
+  
+  
+  footer {
+    background-color: #131313;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+  }
+  
+.titulo-item {
+  display: flex;         
+  align-items: center;    
+  justify-content: center;
+  gap: 15px;              
+}
+
+.titulo-item h1 {
+  color: white;
+  margin: 0;             
+  font-size: 2rem;       
+}
+
+.item-img {
+  width: 80px;            
+  height: auto;
+}
+.titulo-items {
+  display: flex;         
+  align-items: center;    
+  justify-content: center;
+  gap: 35px;              
+}
+.items-img {
+  width: 150px;            
+  height: auto;
+}
+.aumentar{
+ width: 500px;            
+  height: auto;
+}
+
+.carrossel {
+  width: 500px; 
+  margin: 30px auto;
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+  text-align: center;
+  position: relative;
+}
+
+.carrossel img {
+  width: 250px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.carrossel .info {
+  margin-top: 15px;
+  color: white;
+}
+
+.carrossel .info h2 {
+  color: goldenrod;
+  margin-bottom: 10px;
+}
+
+.carrossel .info p {
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: justify;
+  max-height: 120px; 
+  overflow-y: auto; /* adiciona scroll se o texto for muito longo */
+  padding-right: 5px;
+}
+
+.carrossel .seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.carrossel .seta.esquerda { left: 5px; }
+.carrossel .seta.direita { right: 5px; }
+
+footer {
+  background-color: #0d0d0d; 
+  color: #fff;              
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.links-relacionados h3 {
+  color: goldenrod;
+  margin-bottom: 10px;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+.links-relacionados ul {
+  list-style: disc; 
+  margin-left: 20px;
+}
+
+.links-relacionados a {
+  color: goldenrod; 
+  text-decoration: none;
+}
+
+.links-relacionados a:hover {
+  text-decoration: underline;
+}
+
+.creditos {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: white; 
+}
+
+#minhaImagem {
+  width: 300px;   
+  height: auto;  
+}
+
+
+#minhaImagem:hover {
+  width: 400px;  
+  height: auto;   
+}
+
+#customers td,
+#customers th {
+  border: 1px solid #ddd;
+  padding: 8px;
+  vertical-align: middle;
+}
+
+#customers {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#customers thead {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color:goldenrod;
+  color: rgb(26, 24, 24);
+}
+
+#customers tbody > tr:nth-child(even) {
+  background-color: #241e1e;
+}
+
+#customers tbody > tr:hover {
+  background-color: #ddd;
+}
+
+#customers img {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+*{
+  border-radius: 20px;
+  font-size:20px;
+  box-sizing: border-box;
+ }
+ #container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5%;
+  border: 2px solid goldenrod;
+  background-image: linear-gradient(to right, black, black);
+  padding: 10px;
+}
+.grupo{
+ width: 60vi;/*% vertical*/
+}
+input, select,fieldset {
+ width: 90%;
+ padding: 5px;
+ border:2px solid goldenrod;
+ margin-top:2px;
+}
+input[type=radio]{
+ width:5%;
+}
+.btn{
+ background-color: rgb(9, 12, 9);
+ color: white;
+ border: 0px solid rgb(110, 190, 110);
+}
+label{
+ display: block;
+}
+.gen label{
+ display: inline;
+}
